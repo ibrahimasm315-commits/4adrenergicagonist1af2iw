@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #190a1f, #31204d, #7c2d12);
+  color: white;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.app-header {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.app-header h1 {
+  color: #fed7aa;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: #ffedd5;
+  font-size: 17px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+#shuffleBtn {
+  display: block;
+  margin: 15px auto 30px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fb923c, #facc15);
+  color: #1f1304;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#shuffleBtn:hover {
+  transform: scale(1.04);
+}
+
+.question-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+.question-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+}
+
+.option-btn {
+  padding: 13px 15px;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.13);
+  color: white;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #fed7aa;
+  transform: translateX(5px);
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}
+
+.correct {
+  background: #16a34a !important;
+  border-color: #bbf7d0 !important;
+}
+
+.wrong {
+  background: #dc2626 !important;
+  border-color: #fecaca !important;
+}
+
+.feedback {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(0,0,0,0.28);
+  border-left: 5px solid #fed7aa;
+  line-height: 1.7;
+}
+
+.translation {
+  color: #fed7aa;
+  font-weight: 800;
+}
+
+.fun {
+  color: #fde68a;
+  font-weight: 800;
+  margin-top: 6px;
+}
+
+.explanation {
+  color: #fdba74;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #ffedd5;
+}
